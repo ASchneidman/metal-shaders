@@ -1,0 +1,15 @@
+# Build artifacts
+compute
+*.o
+*.d
+*.air
+*.metallib
+build/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+*.xcodeproj/
+*.xcworkspace/
